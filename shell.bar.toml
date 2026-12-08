@@ -7,8 +7,9 @@
 # border/scrim-type keys are role-name tokens Color.qml resolves via
 # composed()->flatColor(); text/active are read with a plain pick() that never
 # unwraps role names, so those two must be literal hex or they render black.
-# The omarchy-bar layer blur rule in overrides/hypr/looknfeel-decoration.lua is
-# now inert for this surface: an opaque bar has nothing to blur through.
+# An opaque bar has nothing to blur through, so the layer blur rule in
+# overrides/hypr/looknfeel-decoration.lua is commented out (2026-12-08). Lower
+# background-alpha and that rule has to come back, as its comment says.
 background        = "background"
 background-alpha  = 1.0
 text             = "#272727"   # foreground
